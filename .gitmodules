@@ -14,9 +14,6 @@
 [submodule "cora"]
 	path = cora
 	url = https://github.com/cleanzr/cora
-[submodule "italy"]
-	path = italy
-	url = https://github.com/cleanzr/italy
 [submodule "klsh"]
 	path = klsh
 	url = https://github.com/cleanzr/klsh
